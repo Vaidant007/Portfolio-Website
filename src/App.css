@@ -1,41 +1,20 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
 
-/*=============== VARIABLES CSS ===============*/
-
-
-
-
-
-
-
-
+/*=============== VARIABLES ===============*/
 :root {
   --header-height: 3rem;
 
-  /*========== Colors ==========*/
-  /*Color mode HSL(hue, saturation, lightness)*/
- /* --hue: 0;
-  --sat: 0%;
-  --title-color: hsl(var(--hue), var(--sat), 20%);
-  --title-color-dark: hsl(var(--hue), var(--sat), 0%);
-  --text-color: hsl(var(--hue), var(--sat), 46%);
-  --body-color: hsl(var(--hue), var(--sat), 98%);
-  --container-color: #fff;
-  */
-  --hue: 220; /* Adjusted for a deep blue tone */
---sat: 50%; /* Moderate saturation for better contrast */
-/*hsl(var(--hue), var(--sat), 85%)*/
---title-color: #f0f0f0; /* Lightened for readability */
---title-color-dark: hsl(var(--hue), var(--sat), 70%);
---text-color:rgb(136 146 176 / 1);
+  /* Colors */
+  --hue: 220;
+  --sat: 50%;
+  --title-color: #f0f0f0;
+  --title-color-dark: hsl(var(--hue), var(--sat), 70%);
+  --text-color: rgb(136 146 176);
+  --body-color: hsl(var(--hue), var(--sat), 8%);
+  --container-color: hsl(var(--hue), var(--sat), 15%);
 
---body-color: hsl(var(--hue), var(--sat), 8%); /* Darker background */
---container-color: hsl(var(--hue), var(--sat), 15%); /* Slightly lighter for contrast */
-
-  /*========== Font and typography ==========*/
+  /* Typography */
   --body-font: "Poppins", sans-serif;
-
-  /*.5rem = 8px | 1rem = 16px ...*/
   --big-font-size: 3.5rem;
   --h1-font-size: 2.25rem;
   --h2-font-size: 1.5rem;
@@ -45,13 +24,12 @@
   --smaller-font-size: 0.813rem;
   --tiny-font-size: 0.625rem;
 
-  /*========== Font weight ==========*/
+  /* Font weight */
   --font-normal: 400;
   --font-medium: 500;
   --font-semi-bold: 600;
 
-  /*========== Margenes Bottom ==========*/
-  /*.5rem = 8px | 1rem = 16px ...*/
+  /* Margins */
   --mb-0-25: 0.25rem;
   --mb-0-5: 0.5rem;
   --mb-0-75: 0.75rem;
@@ -61,13 +39,12 @@
   --mb-2-5: 2.5rem;
   --mb-3: 3rem;
 
-  /*========== z index ==========*/
+  /* Z index */
   --z-tooltip: 10;
   --z-fixed: 100;
   --z-modal: 1000;
 }
 
-/* Responsive typography */
 @media screen and (max-width: 992px) {
   :root {
     --big-font-size: 2.75rem;
@@ -77,7 +54,6 @@
     --normal-font-size: 0.938rem;
     --small-font-size: 0.813rem;
     --smaller-font-size: 0.75rem;
-    --tw-text-opacity: 1;
   }
 }
 
@@ -102,23 +78,18 @@ textarea {
 
 body {
   background-color: #111827;
- /* background-color: #020617;*/
- color: var(--text-color);
-  
- 
-  
- 
+  color: var(--text-color);
 }
+
 input:-webkit-autofill {
   background-color: transparent !important;
-  box-shadow: 0 0 0px 1000px white inset !important;
+  box-shadow: 0 0 0 1000px white inset !important;
   -webkit-text-fill-color: #000 !important;
 }
 
 h1,
 h2,
 h3 {
-  
   color: var(--title-color);
   font-weight: var(--font-semi-bold);
 }
@@ -142,27 +113,25 @@ img {
   height: auto;
 }
 
-/*=============== REUSABLE CSS CLASSES ===============*/
+/*=============== REUSABLE CLASSES ===============*/
 .section {
   padding: 6.5rem 0 2rem;
 }
 
 .section__title {
   font-size: var(--h1-font-size);
-   color: var(--title-color);
+  color: var(--title-color);
 }
 
 .section__subtitle {
   display: block;
   font-size: var(--small-font-size);
   margin-bottom: 4rem;
-  
 }
 
 .section__title,
 .section__subtitle {
   text-align: center;
- 
 }
 
 /*=============== LAYOUT ===============*/
@@ -178,41 +147,10 @@ img {
 }
 
 /*=============== BUTTONS ===============*/
-/*
 .button {
   display: inline-block;
-  
-background-color: var(--title-color);
-  
-  
-  
+  background-color: aqua;
   color: var(--container-color);
-  
-  
-  padding: 1.25rem 2rem;
-  border-radius: 1rem;
-  font-weight: var(--font-medium);
-}
-
-.button:hover {
-  background-color: var(--title-color-dark);
-
-}
-
-.button__icon {
-  margin-left: var(--mb-0-5);
-}
-
-.button--flex {
-  display: inline-flex;
-  align-items: center;
-}
-*/
-.button {
-  display: inline-block;
- /* background-color: var(--title-color); /* Light color for contrast */
- background-color: aqua;
-  color: var(--container-color); /* White or near-white for readability */
   padding: 1.25rem 2rem;
   border-radius: 1rem;
   font-weight: var(--font-medium);
@@ -220,8 +158,9 @@ background-color: var(--title-color);
 }
 
 .button:hover {
-  background-color:	#00BFFF; /* Darker variant on hover */
+  background-color: #00bfff;
 }
+
 .button__icon {
   margin-left: var(--mb-0-5);
 }
@@ -231,11 +170,7 @@ background-color: var(--title-color);
   align-items: center;
 }
 
-
-
-
 /*=============== BREAKPOINTS ===============*/
-/* For large devices */
 @media screen and (max-width: 992px) {
   .container {
     margin-left: var(--mb-1-5);
@@ -252,8 +187,6 @@ background-color: var(--title-color);
   }
 }
 
-/* For medium devices */
-
 @media screen and (max-width: 768px) {
   body {
     margin: 0 0 var(--header-height) 0;
@@ -268,10 +201,6 @@ background-color: var(--title-color);
   }
 }
 
-@media screen and (max-width: 576px) {
-}
-
-/* For small devices */
 @media screen and (max-width: 350px) {
   :root {
     --big-font-size: 2.25rem;
@@ -281,4 +210,76 @@ background-color: var(--title-color);
     margin-left: var(--mb-1);
     margin-right: var(--mb-1);
   }
-} 
+}
+
+/*=============== ONE PAGE SCROLL ===============*/
+#home,
+#about,
+#skills,
+#project,
+#contact {
+  scroll-margin-top: 4.5rem;
+}
+
+#home {
+  min-height: 100vh;
+}
+
+/* space only above the first element of each section */
+#about > :first-child,
+#skills > :first-child,
+#project > :first-child,
+#contact > :first-child {
+  margin-top: 0 !important;
+  padding-top: 2rem !important;
+}
+
+/* small gap between heading, subtitle and content */
+#about .section__title,
+#about .section__subtitle {
+  margin-top: 0 !important;
+}
+
+#about .section__title {
+  margin-bottom: 0.25rem !important;
+}
+
+#about .section__subtitle {
+  margin-bottom: 1.5rem !important;
+}
+
+/* on mobile, no gap is needed for a top header */
+@media screen and (max-width: 768px) {
+  #home,
+  #about,
+  #skills,
+  #project,
+  #contact {
+    scroll-margin-top: 0;
+  }
+}
+ 
+
+/*=============== EQUAL SECTION GAPS ===============*/
+#about > :first-child,
+#project > :first-child,
+#skills > :first-child,
+#contact > :first-child {
+  margin: 0 auto !important;
+  padding-top: 2rem !important;
+  padding-bottom: 0 !important;
+}
+
+#project,
+#skills,
+#contact {
+  margin-top: 12rem;  /* change this to adjust all three gaps */
+}
+
+@media screen and (max-width: 768px) {
+  #project,
+  #skills,
+  #contact {
+    margin-top: 4rem;
+  }
+}

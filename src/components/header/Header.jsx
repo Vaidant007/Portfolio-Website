@@ -1,6 +1,13 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
 import './header.css';
+
+const links = [
+  { id: 'home', label: 'Home', icon: 'uil-estate' },
+  { id: 'about', label: 'About', icon: 'uil-user' },
+  { id: 'project', label: 'Projects', icon: 'uil-scenery' },
+  { id: 'skills', label: 'Skills', icon: 'uil-briefcase' },
+  { id: 'contact', label: 'Contact', icon: 'uil-message' },
+];
 
 const Header = () => {
   const [Toggle, showMenu] = useState(false);
@@ -8,35 +15,17 @@ const Header = () => {
   return (
     <header className="header">
       <nav className="nav container">
-        <Link to="/" className="nav__logo">Vaidant</Link>
+        <a href="#home" className="nav__logo">Vaidant</a>
 
         <div className={Toggle ? "nav__menu show-menu" : "nav__menu"}>
           <ul className="nav__list grid">
-            <li className="nav__item">
-              <Link to="/" className="nav__link" onClick={() => showMenu(false)}>
-                <i className="uil uil-estate nav__icon"></i> Home
-              </Link>
-            </li>
-            <li className="nav__item">
-              <Link to="/about" className="nav__link" onClick={() => showMenu(false)}>
-                <i className="uil uil-user nav__icon"></i> About
-              </Link>
-            </li>
-            <li className="nav__item">
-              <Link to="/skills" className="nav__link" onClick={() => showMenu(false)}>
-                <i className="uil uil-briefcase nav__icon"></i> Skills
-              </Link>
-            </li>
-            <li className="nav__item">
-              <Link to="/project" className="nav__link" onClick={() => showMenu(false)}>
-                <i className="uil uil-scenery nav__icon"></i> Projects
-              </Link>
-            </li>
-            <li className="nav__item">
-              <Link to="/contact" className="nav__link" onClick={() => showMenu(false)}>
-                <i className="uil uil-message nav__icon"></i> Contact
-              </Link>
-            </li>
+            {links.map(({ id, label, icon }) => (
+              <li className="nav__item" key={id}>
+                <a href={`#${id}`} className="nav__link" onClick={() => showMenu(false)}>
+                  <i className={`uil ${icon} nav__icon`}></i> {label}
+                </a>
+              </li>
+            ))}
           </ul>
 
           <i className="uil uil-times nav__close" onClick={() => showMenu(false)}></i>

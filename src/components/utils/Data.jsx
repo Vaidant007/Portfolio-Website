@@ -2,6 +2,8 @@ import AboutImg from '../../assets/Screenshot20.png'
 import Screen from '../../assets/Screenshot23.png'
 import Screen1 from '../../assets/Screenshot38.png'
 import Screen2 from '../../assets/Screenshot26.png'
+import mcpImage from '../../assets/claude.png'
+import portfolioImage from '../../assets/homee.png'
 export const projects = [
     {
       id: 1,
@@ -18,19 +20,13 @@ export const projects = [
   
     {
       id: 2,
-      project_name: "Collaborative Workspace App",
+      project_name: "TestLink – MCP Assessment Platform",
       project_desc:
-        "A real-time collaborative workspace with AI-powered discussion templates and an interactive UI for seamless teamwork 💡.",
-      tech_stack: [
-        "Next.js",
-        "Gemini API",
-        "Tailwind CSS",
-        "Firebase",
-        ,
-      ],
-      project_image: Screen1, // Replace with the actual image path for this project
-      project_url: "https://ai-powred-collaboration-app-5emq.vercel.app/",
-      githubLink: "https://github.com/Vaidant007/Ai-Powred-Collaboration-app",
+        "Remote MCP server over Streamable HTTP: AI apps connect to it over the web and use its tools. 🤖",
+      tech_stack: ["Next.js", "Firestore", "MCP", "Zod", "Vercel"],
+      project_image: mcpImage, // Replace with the actual image path for this project
+      project_url: "https://testlink-tau-one.vercel.app",
+      githubLink: "https://github.com/Vaidant007/testlink",
       
     },
 
@@ -56,5 +52,15 @@ export const projects = [
       githubLink: "https://github.com/Vaidant007/Url-Shortner",
       
     },
+    {
+  id: 1, // use a number no other project has
+  project_name: "Portfolio Website",
+  project_desc:
+    "A responsive one-page portfolio with smooth-scroll navigation that showcases my skills, projects and experience, with a downloadable CV. 💼",
+  tech_stack: ["React.js", "Vite", "Tailwind CSS", "Responsive Web Design"],
+  project_image: portfolioImage,
+  githubLink: "https://github.com/Vaidant007/Portfolio-Website",
+  project_url: "https://portfolio-website-beryl-two-57.vercel.app",
+},
   ];
   
