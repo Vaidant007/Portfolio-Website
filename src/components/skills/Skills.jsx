@@ -1,39 +1,35 @@
-import React from 'react'
-import  "./skills.css"
+import React from "react";
+import "./skills.css";
+
+const groups = [
+  { title: "Languages", items: ["C++", "C", "Python", "JavaScript", "HTML", "CSS"] },
+  { title: "Frameworks & Libraries", items: ["React", "Next.js", "Flask", "Tailwind CSS", "Bootstrap", "Zod"] },
+  { title: "Backend & APIs", items: ["REST APIs", "Firebase", "Firestore", "Google APIs", "Gemini API"] },
+  { title: "Tools & Platforms", items: ["Git", "GitHub", "Vercel", "Netlify", "VS Code"] },
+  { title: "Core CS", items: ["DSA", "OOP", "Hashing"] },
+  { title: "AI / LLM", items: ["MCP", "LLM Post-Training", "Prompt Engineering", "Red Teaming", "RLHF-style Evaluation", "Data Annotation"] },
+];
+
 function Skills() {
   return (
-    <section class="skills section" id="skills">
-  <h2 class="section__title1">Skills</h2>
-  <span class="section__subtitle1">Technical Proficiencies</span>
-  
-  <div class="skills__container">
-    <div class="row">
-      <div class="skill__box">DSA</div>
-      <div class="skill__box">C++</div>
-      <div class="skill__box">C</div>
-      <div class="skill__box">Python</div>
-      <div class="skill__box">HTML</div>
-      <div class="skill__box">CSS</div>
-     
-    </div>
-    <div class="row">
-    <div class="skill__box">API</div>
-      <div class="skill__box">JavaScript</div>
-      <div class="skill__box">React</div>
-      <div class="skill__box">Tailwind</div>
-      <div class="skill__box">Node.js</div>
-    </div>
-    <div class="row center">
-    <div class="skill__box">Git</div>
-      <div class="skill__box">Git Hub</div>
-      <div class="skill__box">LLM Evaluation</div>
-      <div class="skill__box">REST API Integration</div>
-    </div>
-  </div>
-</section>
+    <section className="skills section">
+      <h2 className="section__title1">Skills</h2>
+      <span className="section__subtitle1">Technical Proficiencies</span>
 
-  
-  )
+      <div className="skills__grid">
+        {groups.map(({ title, items }) => (
+          <div className="skills__card" key={title}>
+            <h3>{title}</h3>
+            <ul>
+              {items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }
 
-export default Skills
+export default Skills;

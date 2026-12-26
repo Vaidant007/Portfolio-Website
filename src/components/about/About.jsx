@@ -19,12 +19,12 @@ const About = () => {
             <div className="separator"></div>
 
             <p className="about__description">
-              I recently worked as an <span className='about__description span'>LLM Post-Training Intern at Ethara.ai</span>, where I contributed to model evaluation, dataset curation, and prompt engineering. I enjoy building full-stack projects, including an AI-powered Trip Planner, a Collaborative Workspace App, an Online Movie Streaming Platform, and a URL Shortener.
+              I recently worked as an <span className='about__description span'>LLM Post-Training Intern at Ethara.ai</span>, where I contributed to model evaluation, dataset curation, and prompt engineering. I enjoy building full-stack projects, including an AI-powered Trip Planner, a MCP Assessment Platform, an Online Movie Streaming Platform, and a URL Shortener.
             </p>
             <div className="separator"></div>
 
             <p className="about__description">
-              My tech stack includes <span className='about__description span'>HTML, CSS, JavaScript, React.js,</span> and <span className='about__description span'>Tailwind CSS</span> for frontend development, along with <span className='about__description span'>Node.js</span> and <span className='about__description span'>Firebase</span> for backend services. I am proficient in <span className='about__description span'>C</span> and <span className='about__description span'>C++</span> for programming and have a foundational understanding of Python for scripting and automation tasks.
+              My tech stack includes <span className='about__description span'>HTML, CSS, JavaScript, React.js,</span> and <span className='about__description span'>Tailwind CSS</span> for frontend development, along with <span className='about__description span'>Next.js</span> and <span className='about__description span'>Firebase</span> for backend services. I am proficient in <span className='about__description span'>C</span> and <span className='about__description span'>C++</span> for programming and have a foundational understanding of Python for scripting and automation tasks.
             </p>
             <p className="about__description1">
               I'm always looking to take on new challenges and grow as a developer.
